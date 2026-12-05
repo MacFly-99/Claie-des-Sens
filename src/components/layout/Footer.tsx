@@ -2,9 +2,9 @@ import Link from "next/link";
 
 export default function Footer() {
   const navigation = [
-    { name: "L'Univers", href: "/" },
+    { name: "L'Univers de l'Association", href: "/" },
     { name: "Découvrir Claie", href: "/decouvrir-claie" },
-    { name: "Les Livres", href: "/livres" },
+    { name: "Les Livres de Claie", href: "/livres" },
     { name: "Contact", href: "/contact" },
   ];
 
