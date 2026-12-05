@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Nunito_Sans } from "next/font/google";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -23,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Claie des Sens",
   },
   description:
-    "Association Claire des Sens - Accompagner, guider, transmettre. Découvrez l'univers de Claie Aventur.",
+    "Association Claie des Sens - Accompagner, guider, transmettre. Découvrez l'univers de Claie Aventur.",
   metadataBase: new URL("https://www.claiedessens.com"),
   alternates: {
     canonical: "/",
@@ -56,7 +58,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr" className={`${cormorant.variable} ${nunito.variable}`}>
-      <body>{children}</body>
+      <body className="min-h-screen flex flex-col">
+        <Header />
+        <main className="grow">{children}</main>
+        <Footer />
+      </body>
     </html>
   );
 }
