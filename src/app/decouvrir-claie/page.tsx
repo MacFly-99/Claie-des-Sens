@@ -1,11 +1,12 @@
 import { Metadata } from "next";
 import Button from "@/components/ui/Button";
+import Breadcrumb from "@/components/ui/Breadcrumb";
 import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Découvrir Claie",
   description:
-    "Découvrez le parcours, la philosophie et l&apos;engagement de Claie Aventur, fondatrice de l&apos;association Claie des Sens. Un accompagnement humain et global.",
+    "Découvrez le parcours, la philosophie et l'engagement de Claie Aventur, fondatrice de l'association Claie des Sens. Un accompagnement humain et global.",
   alternates: {
     canonical: "/decouvrir-claie",
   },
@@ -17,6 +18,11 @@ export default function DecouvrirClaie() {
       {/* SECTION HERO avec la citation */}
       <section className="relative px-6 pt-24 pb-16 lg:px-8 bg-fond text-center">
         <div className="mx-auto max-w-4xl">
+          {/* Fil d'Ariane (aligné à gauche) */}
+          <div className="text-left">
+            <Breadcrumb items={[{ label: "Découvrir Claie" }]} />
+          </div>
+
           <h1 className="text-5xl font-heading tracking-tight text-texte sm:text-6xl mb-8">
             Découvrir <span className="text-dore italic">Claie</span>
           </h1>
