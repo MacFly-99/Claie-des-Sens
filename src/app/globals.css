@@ -5,10 +5,10 @@
   --font-heading: var(--font-cormorant), serif;
   --font-body: var(--font-nunito), sans-serif;
 
-  /* Palette validée */
+  /* Palette validée & optimisée pour le contraste */
   --color-dore: #c9a227;
-  --color-dore-fonce: #b8860b;
-  --color-violet: #7d5a8c;
+  --color-dore-fonce: #a67c00; /* Assombri pour l'accessibilité du texte */
+  --color-violet: #684a77; /* Assombri pour le contraste */
   --color-violet-clair: #9b7ead;
   --color-sauge: #b7c9b1;
   --color-sauge-clair: #d1dfc9;

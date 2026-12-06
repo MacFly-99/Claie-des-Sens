@@ -15,7 +15,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start text-center md:text-left">
           {/* Colonne 1 : Logo */}
           <div className="flex flex-col items-center md:items-start space-y-4 md:col-span-3">
-            <Link href="/">
+            <Link href="/" className="p-2 -m-2">
               <Image
                 src="/logo.png"
                 alt="Claie des Sens"
@@ -49,13 +49,13 @@ export default function Footer() {
             </p>
             <a
               href="mailto:contact.claiedessens@gmail.com"
-              className="text-sm font-medium text-texte-doux hover:text-dore transition-colors"
+              className="text-sm font-medium text-texte-doux hover:text-dore-fonce transition-colors py-2"
             >
               contact.claiedessens@gmail.com
             </a>
             <a
               href="tel:+33788265230"
-              className="text-sm font-medium text-texte-doux hover:text-dore transition-colors"
+              className="text-sm font-medium text-texte-doux hover:text-dore-fonce transition-colors py-2"
             >
               +33 7 88 26 52 30
             </a>
@@ -63,7 +63,7 @@ export default function Footer() {
 
           {/* Colonne 4 : Navigation & Légal */}
           <div className="flex flex-col items-center md:items-start space-y-6 md:col-span-2">
-            <div className="flex flex-col items-center md:items-start space-y-2">
+            <div className="flex flex-col items-center md:items-start space-y-1">
               <p className="text-xs font-heading tracking-widest text-texte uppercase mb-2">
                 Navigation
               </p>
@@ -71,7 +71,7 @@ export default function Footer() {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="text-sm font-medium text-texte-doux hover:text-dore transition-colors"
+                  className="text-sm font-medium text-texte-doux hover:text-dore-fonce transition-colors py-2 px-1"
                 >
                   {item.name}
                 </Link>
@@ -81,13 +81,13 @@ export default function Footer() {
             <div className="flex flex-col items-center md:items-start space-y-1 pt-4 border-t border-sauge-clair/50 w-full">
               <Link
                 href="/politique-de-confidentialite"
-                className="text-xs font-medium text-texte hover:text-dore underline transition-colors text-left"
+                className="text-xs font-medium text-texte-doux hover:text-dore-fonce underline transition-colors text-left py-2 px-1"
               >
                 CONFIDENTIALITÉ
               </Link>
               <Link
                 href="/mentions-legales"
-                className="text-xs font-medium text-texte hover:text-dore underline transition-colors text-left"
+                className="text-xs font-medium text-texte-doux hover:text-dore-fonce underline transition-colors text-left py-2 px-1"
               >
                 MENTIONS LÉGALES
               </Link>

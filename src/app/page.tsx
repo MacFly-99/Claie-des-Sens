@@ -14,9 +14,7 @@ export default function Home() {
       "@type": "Person",
       name: "Claie Aventur",
     },
-    sameAs: [
-      // TODO: Ajouter les liens LinkedIn, Facebook et Amazon quand le client les aura fournis
-    ],
+    sameAs: [],
   };
 
   return (
@@ -27,12 +25,12 @@ export default function Home() {
       />
 
       <div className="flex flex-col min-h-screen">
-        {/* SECTION HERO (Fond propre, sans image en background) */}
+        {/* SECTION HERO */}
         <section className="relative px-6 pt-24 pb-20 lg:px-8 grow flex items-center justify-center bg-fond">
           <div className="mx-auto max-w-4xl text-center">
             <h1 className="text-5xl font-heading tracking-tight text-texte sm:text-7xl mb-8 leading-tight">
               L&apos;Univers <br className="hidden sm:block" />
-              <span className="text-dore italic">Claie des Sens</span>
+              <span className="text-dore-fonce italic">Claie des Sens</span>
             </h1>
             <p className="text-lg leading-8 text-texte-doux mb-12 max-w-2xl mx-auto font-medium">
               Accueillir. Accompagner. Transmettre.
@@ -56,7 +54,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION IMAGE DE L&apos;ASSOCIATION (Redimensionnée et mise en valeur) */}
+        {/* SECTION IMAGE DE L'ASSOCIATION (LCP Optimisé) */}
         <section className="w-full bg-white/50 border-y border-sauge-clair/30 py-16 px-4 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <div className="rounded-lg overflow-hidden shadow-xl border border-sauge-clair/50 bg-white">
@@ -67,12 +65,15 @@ export default function Home() {
                 height={1080}
                 className="w-full h-auto object-contain"
                 priority
+                fetchPriority="high" // Forcé pour Lighthouse
+                quality={85}
+                sizes="(max-width: 1024px) 100vw, 1024px"
               />
             </div>
           </div>
         </section>
 
-        {/* SECTION LE CHEMINEMENT (5 ÉTAPES) */}
+        {/* SECTION LE CHEMINEMENT */}
         <section className="py-24 px-6 lg:px-8 bg-fond">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-16">
@@ -98,7 +99,6 @@ export default function Home() {
             </div>
 
             <div className="space-y-12">
-              {/* Étape 1 */}
               <div className="border-l-2 border-violet pl-6 py-2">
                 <h3 className="text-2xl font-heading text-violet italic mb-4">
                   SE RENCONTRER
@@ -113,7 +113,6 @@ export default function Home() {
                 </p>
               </div>
 
-              {/* Étape 2 */}
               <div className="border-l-2 border-violet pl-6 py-2">
                 <h3 className="text-2xl font-heading text-violet italic mb-4">
                   SE LIBÉRER
@@ -137,7 +136,6 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Étape 3 */}
               <div className="border-l-2 border-violet pl-6 py-2">
                 <h3 className="text-2xl font-heading text-violet italic mb-4">
                   SE POSITIONNER
@@ -158,7 +156,6 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Étape 4 */}
               <div className="border-l-2 border-violet pl-6 py-2">
                 <h3 className="text-2xl font-heading text-violet italic mb-4">
                   INCARNER
@@ -191,7 +188,6 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Étape 5 */}
               <div className="border-l-2 border-violet pl-6 py-2">
                 <h3 className="text-2xl font-heading text-violet italic mb-4">
                   CRÉER
@@ -210,7 +206,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION L&apos;APPROCHE */}
+        {/* SECTION L'APPROCHE */}
         <section className="py-24 px-6 lg:px-8 bg-violet/5 border-y border-violet/10">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-heading text-violet mb-8 text-center md:text-left">
@@ -331,9 +327,9 @@ export default function Home() {
             <Button
               href="/livres"
               variant="primary"
-              className="bg-dore hover:bg-dore-fonce text-texte"
+              className="bg-dore hover:bg-dore-fonce text-white"
             >
-              Découvrir mes livres
+              Découvrir ses livres
             </Button>
           </div>
         </section>
