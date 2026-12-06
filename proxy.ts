@@ -52,6 +52,10 @@ export function proxy(request: NextRequest) {
   );
   response.headers.set("X-XSS-Protection", "0");
 
+  // Nouveaux en-têtes de sécurité Cross-Origin
+  response.headers.set("Cross-Origin-Opener-Policy", "same-origin");
+  response.headers.set("Cross-Origin-Resource-Policy", "same-origin");
+
   return response;
 }
 
