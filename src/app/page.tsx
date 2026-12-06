@@ -1,13 +1,13 @@
 import Button from "@/components/ui/Button";
+import Image from "next/image";
 
 export default function Home() {
-  // Données structurées JSON-LD pour le SEO
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Claie des Sens",
     url: "https://www.claiedessens.com",
-    logo: "https://www.claiedessens.com/logo.png", // TODO: Remplacer par l'URL réelle du logo
+    logo: "https://www.claiedessens.com/logo.png",
     description:
       "Association dédiée à l&apos;accompagnement, à la guidance et à la transmission. Un espace pour se reconnecter à soi.",
     founder: {
@@ -27,7 +27,7 @@ export default function Home() {
       />
 
       <div className="flex flex-col min-h-screen">
-        {/* SECTION HERO */}
+        {/* SECTION HERO (Fond propre, sans image en background) */}
         <section className="relative px-6 pt-24 pb-20 lg:px-8 grow flex items-center justify-center bg-fond">
           <div className="mx-auto max-w-4xl text-center">
             <h1 className="text-5xl font-heading tracking-tight text-texte sm:text-7xl mb-8 leading-tight">
@@ -38,7 +38,6 @@ export default function Home() {
               Accueillir. Accompagner. Transmettre.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-              {/* Bouton passé en violet (variant secondary) */}
               <Button
                 href="/decouvrir-claie"
                 variant="secondary"
@@ -57,33 +56,18 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION INTRODUCTION */}
-        <section className="py-20 px-6 lg:px-8 bg-white/50 border-y border-sauge-clair/30">
-          <div className="max-w-3xl mx-auto">
-            <div className="space-y-6 text-lg text-texte-doux leading-relaxed">
-              <p>
-                <strong className="font-semibold text-texte">
-                  Depuis 2013, l&apos;association CLAIE DES SENS
-                </strong>{" "}
-                accompagne celles et ceux qui traversent les blessures, les
-                traumatismes, les violences, l&apos;épuisement ou les grandes
-                ruptures de vie.
-              </p>
-              <p>
-                Un espace pour se déposer, être écouté, se reconstruire et
-                retrouver le chemin de son autonomie.
-              </p>
-              <p>
-                À travers les soins psycho-corporels, les ateliers créatifs, les
-                groupes de parole et les séjours de reconstruction, nous plaçons
-                l&apos;humain au cœur de chaque accompagnement.
-              </p>
-              <p className="font-heading text-2xl italic text-violet mt-8 text-center">
-                Accueillir. Accompagner. Transmettre.
-                <br />
-                Pour permettre à chacun de retrouver sa place et la liberté
-                d&apos;être.
-              </p>
+        {/* SECTION IMAGE DE L&apos;ASSOCIATION (Redimensionnée et mise en valeur) */}
+        <section className="w-full bg-white/50 border-y border-sauge-clair/30 py-16 px-4 lg:px-8">
+          <div className="max-w-4xl mx-auto">
+            <div className="rounded-lg overflow-hidden shadow-xl border border-sauge-clair/50 bg-white">
+              <Image
+                src="/images/l_association.webp"
+                alt="L'association Claie des Sens - Accueillir, Accompagner, Transmettre, Agir Ensemble"
+                width={1920}
+                height={1080}
+                className="w-full h-auto object-contain"
+                priority
+              />
             </div>
           </div>
         </section>
@@ -104,7 +88,7 @@ export default function Home() {
                 <br />
                 <br />
                 <strong className="text-texte">
-                  Mais ce qui nous a construit ne doit pas forcément décider de
+                  Mais ce qui nous a construits ne doit pas forcément décider de
                   la suite.
                 </strong>
                 <br />
@@ -333,7 +317,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION APPEL À L'ACTION - Les Livres de Claie */}
+        {/* SECTION APPEL À L&apos;ACTION - Les Livres */}
         <section className="py-20 px-6 lg:px-8 bg-violet text-fond text-center">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-3xl font-heading mb-6 text-white">

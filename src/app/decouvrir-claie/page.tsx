@@ -1,0 +1,260 @@
+import { Metadata } from "next";
+import Button from "@/components/ui/Button";
+import Image from "next/image";
+
+export const metadata: Metadata = {
+  title: "Découvrir Claie",
+  description:
+    "Découvrez le parcours, la philosophie et l&apos;engagement de Claie Aventur, fondatrice de l&apos;association Claie des Sens. Un accompagnement humain et global.",
+  alternates: {
+    canonical: "/decouvrir-claie",
+  },
+};
+
+export default function DecouvrirClaie() {
+  return (
+    <div className="flex flex-col min-h-screen">
+      {/* SECTION HERO avec la citation */}
+      <section className="relative px-6 pt-24 pb-16 lg:px-8 bg-fond text-center">
+        <div className="mx-auto max-w-4xl">
+          <h1 className="text-5xl font-heading tracking-tight text-texte sm:text-6xl mb-8">
+            Découvrir <span className="text-dore italic">Claie</span>
+          </h1>
+
+          <div className="bg-dore/10 border border-dore/30 py-6 px-4 md:px-12 rounded-sm mb-8 inline-block transform -rotate-1 shadow-sm">
+            <p className="text-xl md:text-2xl font-heading text-dore-fonce uppercase tracking-wider font-semibold">
+              DEMAIN, IL SERA TROP TARD POUR VIVRE AUJOURD&apos;HUI !
+            </p>
+          </div>
+
+          <p className="text-lg leading-8 text-texte-doux max-w-2xl mx-auto">
+            Fondatrice de l&apos;association Claie des Sens, je vous accompagne
+            sur le chemin de la reconstruction et de la reconnexion à vous-même.
+          </p>
+        </div>
+      </section>
+
+      {/* SECTION BIOGRAPHIE */}
+      <section className="py-16 px-6 lg:px-8 bg-white/50 border-y border-sauge-clair/30">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+          {/* Image entre_nous.webp */}
+          <div className="relative aspect-4/5 rounded-sm overflow-hidden shadow-lg border border-sauge-clair/50">
+            <Image
+              src="/images/entre_nous.webp"
+              alt="Claie et l'association Claie des Sens"
+              fill
+              className="object-cover object-center"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              priority
+            />
+          </div>
+
+          {/* Texte de présentation */}
+          <div className="space-y-6 text-texte-doux leading-relaxed text-lg">
+            <h2 className="text-3xl font-heading text-violet mb-6">
+              Mon parcours, ma vocation
+            </h2>
+
+            <p className="font-medium text-texte">
+              Ici, chaque histoire a sa place. Femme, homme, parent ou toute la
+              famille : cet espace vous appartient.
+            </p>
+            <p>
+              Je m&apos;appelle Claie AVENTUR, avec l&apos;association Claie des
+              Sens, j&apos;ai imaginé un lieu qui donne de l&apos;énergie et
+              aide le corps, le cœur et l&apos;esprit à avancer, dans le
+              Valromey.
+            </p>
+            <p>
+              Mon rôle : faire le lien entre là où vous en êtes et là où vous
+              voulez aller. Ma façon de travailler tient en une phrase : vous
+              accompagner pas à pas, pour revenir à l&apos;essentiel, à vos sens
+              et à votre équilibre.
+            </p>
+            <p>
+              Depuis plus de dix ans, j&apos;accompagne les femmes et les hommes
+              qui traversent des périodes de fragilité, de bouleversement ou qui
+              ressentent le besoin profond de se reconnecter à leur essence.
+            </p>
+            <p>
+              Mon propre chemin de guérison et de transformation m&apos;a
+              conduite à créer{" "}
+              <strong className="text-texte">Claie des Sens</strong> en 2013.
+              J&apos;y ai rassemblé des approches complémentaires pour offrir un
+              espace sécurisant, où l&apos;écoute et la bienveillance sont au
+              cœur de chaque rencontre.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* NOUVELLE SECTION : LE CHEMIN */}
+      <section className="py-24 px-6 lg:px-8 bg-fond">
+        <div className="max-w-4xl mx-auto">
+          <div className="space-y-8 text-texte-doux leading-relaxed text-lg text-center md:text-left">
+            <p>
+              Mes voyages, ceux que j&apos;ai faits dans le monde et ceux que
+              j&apos;ai faits en moi, m&apos;ont appris des choses et m&apos;ont
+              fait passer par des étapes décisives. Rien n&apos;a compté autant
+              que le travail que j&apos;ai décidé d&apos;entreprendre sur
+              moi-même. Pas un travail de surface. Une descente dans ce que
+              j&apos;ai de plus profond, là où les blessures sont enfouies.
+              J&apos;ai appris à les regarder, à les comprendre, à les défaire,
+              à les soigner.
+            </p>
+
+            <p className="font-heading text-2xl italic text-violet py-6 border-y border-violet/10 my-8">
+              De ce chemin est née une conviction simple : nous avons toujours
+              le choix. Guérir ou subir. Vivre sa vie pour de bon ou la
+              supporter. Se rencontrer enfin ou continuer à se fuir.
+            </p>
+
+            <p>
+              Cette évidence ne m&apos;a plus quittée. Pour exister vraiment, il
+              faut apprendre à se connaître, à s&apos;accueillir, à
+              s&apos;accepter tel que l&apos;on est.
+            </p>
+
+            <p>
+              Se connaître, c&apos;est aussi reconnaître ce qui nous met en
+              mouvement, honorer ses valeurs, rester fidèle à ce qui donne du
+              sens à notre existence. Quand on arrête de lutter contre ce que
+              l&apos;on est, quelque chose s&apos;ouvre. Une porte discrète,
+              mais réelle.
+            </p>
+
+            <p className="font-semibold text-texte text-xl mt-10 text-center italic">
+              On ne traverse plus la vie en la subissant. On la choisit. On
+              l&apos;habite. On la vit, pleinement.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION PHILOSOPHIE */}
+      <section className="py-24 px-6 lg:px-8 bg-violet/5 border-y border-violet/10">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl font-heading text-violet mb-4">
+              Ma philosophie d&apos;accompagnement
+            </h2>
+            <p className="text-texte-doux max-w-2xl mx-auto">
+              Parce que chaque histoire est unique, l&apos;accompagnement se
+              doit d&apos;être global, profond et profondément humain.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="bg-white p-8 rounded-sm shadow-sm border border-violet/5">
+              <div className="w-12 h-12 bg-violet/10 text-violet rounded-full flex items-center justify-center mb-6">
+                <svg
+                  className="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"
+                  />
+                </svg>
+              </div>
+              <h3 className="text-xl font-heading text-texte mb-3">
+                L&apos;humain au centre
+              </h3>
+              <p className="text-sm text-texte-doux leading-relaxed">
+                Les outils et les méthodes ne dirigent pas. La personne reste
+                toujours au centre de l&apos;accompagnement, avec son rythme, sa
+                sensibilité et ses besoins propres.
+              </p>
+            </div>
+
+            <div className="bg-white p-8 rounded-sm shadow-sm border border-sauge-clair/40">
+              <div className="w-12 h-12 bg-sauge-clair text-texte rounded-full flex items-center justify-center mb-6">
+                <svg
+                  className="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                  />
+                </svg>
+              </div>
+              <h3 className="text-xl font-heading text-texte mb-3">
+                La bienveillance
+              </h3>
+              <p className="text-sm text-texte-doux leading-relaxed">
+                Créer un espace assez juste, assez sûr et assez conscient pour
+                que vous puissiez vous déposer, être écouté et retrouver votre
+                capacité de choisir.
+              </p>
+            </div>
+
+            <div className="bg-white p-8 rounded-sm shadow-sm border border-dore/10">
+              <div className="w-12 h-12 bg-dore/10 text-dore-fonce rounded-full flex items-center justify-center mb-6">
+                <svg
+                  className="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+                  />
+                </svg>
+              </div>
+              <h3 className="text-xl font-heading text-texte mb-3">
+                La transmission
+              </h3>
+              <p className="text-sm text-texte-doux leading-relaxed">
+                À travers les ateliers, les groupes de parole et les écrits, je
+                souhaite transmettre des clés de compréhension et des espaces de
+                liberté.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION APPEL À L&apos;ACTION */}
+      <section className="py-20 px-6 lg:px-8 bg-violet text-fond text-center">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-3xl font-heading mb-6 text-white">
+            Envie d&apos;échanger ?
+          </h2>
+          <p className="text-fond/80 leading-relaxed mb-10 max-w-xl mx-auto">
+            Chaque chemin est unique. Si vous ressentez le besoin d&apos;être
+            accompagné(e) ou si vous avez des questions, n&apos;hésitez pas à me
+            contacter directement.
+          </p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
+            <Button
+              href="/contact"
+              variant="primary"
+              className="bg-dore hover:bg-dore-fonce text-texte w-full sm:w-auto"
+            >
+              Me contacter
+            </Button>
+            <Button
+              href="/livres"
+              variant="outline"
+              className="border-white text-white hover:bg-white hover:text-violet w-full sm:w-auto"
+            >
+              Découvrir mes livres
+            </Button>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
