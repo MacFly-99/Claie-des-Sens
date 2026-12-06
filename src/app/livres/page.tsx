@@ -13,81 +13,80 @@ export const metadata: Metadata = {
 };
 
 export default function Livres() {
-  // Liste des livres basée sur l'ordre demandé
   const livres = [
     {
       titre: "L'infanticide ratée",
       fichier: "l-infanticide-rate.webp",
-      amazonUrl: "#", // TODO: Remplacer par l'URL Amazon du livre
+      amazonUrl: "#",
       description:
         "Une plongée bouleversante dans les méandres de l'âme humaine.",
     },
     {
       titre: "Journal d'une mère",
       fichier: "journal-d-une-mere.webp",
-      amazonUrl: "#", // TODO: Remplacer par l'URL Amazon du livre
+      amazonUrl: "#",
       description:
         "Un témoignage poignant sur la maternité, ses joies et ses épreuves.",
     },
     {
       titre: "Mon combat",
       fichier: "mon-combat.webp",
-      amazonUrl: "#", // TODO: Remplacer par l'URL Amazon du livre
+      amazonUrl: "#",
       description:
         "Le récit d'un cheminement personnel vers la liberté et la guérison.",
     },
     {
       titre: "Feminessences",
       fichier: "feminessences.webp",
-      amazonUrl: "#", // TODO: Remplacer par l'URL Amazon du livre
+      amazonUrl: "#",
       description:
         "Un recueil poétique et intime sur l'essence de la féminité.",
     },
     {
       titre: "Au-delà de moi",
       fichier: "au-dela-de-moi.webp",
-      amazonUrl: "#", // TODO: Remplacer par l'URL Amazon du livre
+      amazonUrl: "#",
       description:
         "Une réflexion profonde sur le dépassement de soi et la quête de sens.",
     },
     {
       titre: "Souffle de vie",
       fichier: "souffle-de-vie.webp",
-      amazonUrl: "#", // TODO: Remplacer par l'URL Amazon du livre
+      amazonUrl: "#",
       description:
         "Des mots pour inspirer, respirer et retrouver l'énergie vitale.",
     },
     {
       titre: "Un pas à la fois",
       fichier: "un-pas-a-la-fois.webp",
-      amazonUrl: "#", // TODO: Remplacer par l'URL Amazon du livre
+      amazonUrl: "#",
       description:
         "Une invitation à avancer à son propre rythme sur le chemin de la vie.",
     },
     {
       titre: "À l'aube de mon cœur",
       fichier: "a-l-aube-de-mon-coeur.webp",
-      amazonUrl: "#", // TODO: Remplacer par l'URL Amazon du livre
+      amazonUrl: "#",
       description:
         "Un voyage au cœur des émotions et de la reconstruction de soi.",
     },
     {
       titre: "De feu, de flamme, femme",
       fichier: "de-feu-de-flamme-femme.webp",
-      amazonUrl: "#", // TODO: Remplacer par l'URL Amazon du livre
+      amazonUrl: "#",
       description: "Un hommage à la force et à la résilience des femmes.",
     },
   ];
 
   return (
     <div className="flex flex-col min-h-screen bg-fond">
-      {/* SECTION HERO */}
       <section className="relative px-6 pt-24 pb-16 lg:px-8 bg-violet/5 border-b border-violet/10">
         <div className="max-w-6xl mx-auto">
           <Breadcrumb items={[{ label: "Les Livres" }]} />
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-heading tracking-tight text-texte mb-6">
-              Les écrits de <span className="text-dore italic">Claie</span>
+              Les écrits de{" "}
+              <span className="text-dore-fonce italic">Claie</span>
             </h1>
             <p className="text-lg leading-8 text-texte-doux max-w-2xl mx-auto">
               Au fil des années, Claie Aventur a posé des mots sur des maux, des
@@ -98,7 +97,6 @@ export default function Livres() {
         </div>
       </section>
 
-      {/* GRILLE DES LIVRES */}
       <section className="py-20 px-6 lg:px-8">
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
@@ -107,7 +105,6 @@ export default function Livres() {
                 key={livre.fichier}
                 className="group flex flex-col bg-white rounded-sm overflow-hidden border border-sauge-clair/40 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
               >
-                {/* Couverture du livre */}
                 <div className="relative aspect-2/3 w-full overflow-hidden bg-sauge-clair/20">
                   <Image
                     src={`/images/livres/${livre.fichier}`}
@@ -115,12 +112,11 @@ export default function Livres() {
                     fill
                     className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    quality={80}
                   />
-                  {/* Voile sombre au survol pour faire ressortir le bouton */}
                   <div className="absolute inset-0 bg-texte/0 group-hover:bg-texte/10 transition-colors duration-300"></div>
                 </div>
 
-                {/* Détails du livre */}
                 <div className="p-6 flex flex-col grow">
                   <h2 className="text-xl font-heading text-texte mb-2 group-hover:text-violet transition-colors">
                     {livre.titre}
@@ -129,12 +125,12 @@ export default function Livres() {
                     {livre.description}
                   </p>
 
-                  {/* Bouton Amazon */}
+                  {/* Bouton Amazon avec texte blanc pour le contraste */}
                   <a
                     href={livre.amazonUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center w-full px-4 py-3 bg-fond border border-dore/30 text-dore-fonce text-sm font-medium rounded-sm hover:bg-dore hover:text-white transition-colors"
+                    className="inline-flex items-center justify-center w-full px-4 py-3 bg-dore border border-dore/30 text-white text-sm font-medium rounded-sm hover:bg-dore-fonce transition-colors"
                   >
                     <svg
                       className="w-4 h-4 mr-2"
@@ -158,7 +154,6 @@ export default function Livres() {
         </div>
       </section>
 
-      {/* SECTION RETOUR / CTA */}
       <section className="py-16 px-6 lg:px-8 bg-violet text-fond text-center border-t border-violet-clair/20">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-2xl font-heading mb-4 text-white">
@@ -171,7 +166,7 @@ export default function Livres() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center px-6 py-3 bg-dore text-texte font-medium rounded-sm hover:bg-dore-fonce transition-colors"
+            className="inline-flex items-center justify-center px-6 py-3 bg-dore text-white font-medium rounded-sm hover:bg-dore-fonce transition-colors"
           >
             Prendre contact
           </Link>

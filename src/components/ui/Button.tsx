@@ -22,7 +22,9 @@ export default function Button({
   const variants = {
     primary: "bg-dore text-white hover:bg-dore-fonce",
     secondary: "bg-violet text-white hover:bg-violet-clair",
-    outline: "border border-dore text-dore hover:bg-dore hover:text-white",
+    // Modification ici pour le contraste (bordure et texte violets)
+    outline:
+      "border border-violet text-violet hover:bg-violet hover:text-white",
   };
 
   const combinedClasses = `${baseStyles} ${variants[variant]} ${className}`;

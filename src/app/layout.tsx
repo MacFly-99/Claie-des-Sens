@@ -20,7 +20,7 @@ const nunito = Nunito_Sans({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#7D5A8C", // Couleur violette pour la barre d'adresse mobile
+  themeColor: "#684A77",
   width: "device-width",
   initialScale: 1,
 };
@@ -59,7 +59,6 @@ export const metadata: Metadata = {
     icon: [
       { url: "/favicon.ico" },
       { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
-      { url: "/favicon.png", type: "image/png" },
     ],
     apple: [
       { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
