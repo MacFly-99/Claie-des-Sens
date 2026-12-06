@@ -2,14 +2,15 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navigation = [
-    { name: "L'Univers de l'Association", href: "/" },
+    { name: "L'Univers", href: "/" },
     { name: "Découvrir Claie", href: "/decouvrir-claie" },
-    { name: "Les Livres de Claie", href: "/livres" },
+    { name: "Les Livres", href: "/livres" },
     { name: "Contact", href: "/contact" },
   ];
 
@@ -17,14 +18,25 @@ export default function Header() {
     <header className="bg-fond/90 backdrop-blur-md sticky top-0 z-50 border-b border-sauge-clair">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-24">
-          {/* Logo Placeholder */}
+          {/* Logo + Texte */}
           <div className="shrink-0 flex items-center">
-            <Link
-              href="/"
-              className="text-2xl font-heading text-texte tracking-widest uppercase"
-            >
-              {/* TODO: Remplacer par le logo officiel du client */}
-              Claie des Sens
+            <Link href="/" className="flex items-center group">
+              <Image
+                src="/logo.png"
+                alt="Logo Claie des Sens"
+                width={160}
+                height={60}
+                className="h-16 w-auto object-contain transition-transform group-hover:scale-105"
+                priority
+              />
+              <div className="hidden lg:block ml-4 pl-4 border-l border-dore/40">
+                <span className="block font-heading text-lg tracking-[0.15em] text-texte uppercase leading-tight">
+                  L&apos;Association
+                </span>
+                <span className="block font-heading text-lg tracking-[0.15em] text-dore italic leading-tight">
+                  Claie des Sens
+                </span>
+              </div>
             </Link>
           </div>
 
@@ -75,9 +87,9 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Menu Mobile Déroulant */}
+      {/* Menu Mobile */}
       {isOpen && (
-        <div className="md:hidden bg-fond border-b border-sauge-clair">
+        <div className="md:hidden bg-fond border-b border-sauge-clair absolute w-full left-0 shadow-lg">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
             {navigation.map((item) => (
               <Link
