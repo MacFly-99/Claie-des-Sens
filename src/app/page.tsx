@@ -333,7 +333,7 @@ export default function Home() {
               variant="primary"
               className="bg-dore hover:bg-dore-fonce text-texte"
             >
-              Découvrir ses livres
+              Découvrir mes livres
             </Button>
           </div>
         </section>
