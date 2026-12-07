@@ -21,8 +21,7 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   productionBrowserSourceMaps: false,
-  cacheComponents: true,
-  partialPrefetching: true,
+  // cacheComponents: true, // ❌ SUPPRIMÉ : incompatible avec force-dynamic
   turbopack: {
     rules: {
       "*.css": {
