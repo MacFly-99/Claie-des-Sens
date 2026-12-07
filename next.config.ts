@@ -15,6 +15,8 @@ const securityHeaders = [
   },
   { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
   { key: "Cross-Origin-Resource-Policy", value: "same-origin" },
+  // Ajout de la règle CORS pour remplacer le "*" de Vercel
+  { key: "Access-Control-Allow-Origin", value: "https://www.claiedessens.com" },
 ];
 
 const nextConfig: NextConfig = {
