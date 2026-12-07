@@ -9,12 +9,16 @@ export default function Home() {
     url: "https://www.claiedessens.com",
     logo: "https://www.claiedessens.com/logo.png",
     description:
-      "Association dédiée à l&apos;accompagnement, à la guidance et à la transmission. Un espace pour se reconnecter à soi.",
+      "Association dédiée à l'accompagnement, à la guidance et à la transmission. Un espace pour se reconnecter à soi.",
     founder: {
       "@type": "Person",
       name: "Claie Aventur",
     },
-    sameAs: [],
+    sameAs: [
+      "https://www.linkedin.com/in/claiedessens",
+      "https://www.instagram.com/claiedessens?cnvx=MWk5OWtpdjZoN3FhZA%3D%3D&utm_source=qr",
+      "https://www.amazon.com/stores/Claie-Aventur/author/B00EZMNFJM?ref=ap_rdr&shoppingPortalEnabled=true&ccs_id=4a35d968-bb24-4146-996f-2eaa452c893f",
+    ],
   };
 
   return (
@@ -29,13 +33,15 @@ export default function Home() {
         <section className="relative px-6 pt-24 pb-20 lg:px-8 grow flex items-center justify-center bg-fond">
           <div className="mx-auto max-w-4xl text-center">
             <h1 className="text-5xl font-heading tracking-tight text-texte sm:text-7xl mb-8 leading-tight">
-              L&apos;Univers <br className="hidden sm:block" />
-              <span className="text-dore-fonce italic">Claie des Sens</span>
+              L&apos;ESPACE <br className="hidden sm:block" />
+              <span className="text-dore-fonce italic">CLAIE DES SENS</span>
             </h1>
-            <p className="text-lg leading-8 text-texte-doux mb-12 max-w-2xl mx-auto font-medium">
-              Accueillir. Accompagner. Transmettre.
+
+            <p className="text-xl leading-8 text-texte-doux mb-12 max-w-2xl mx-auto font-medium">
+              Passer de guérir son histoire à créer son existence
             </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
+
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-16">
               <Button
                 href="/decouvrir-claie"
                 variant="secondary"
@@ -51,10 +57,38 @@ export default function Home() {
                 Prendre contact
               </Button>
             </div>
+
+            {/* TEXTE INTRO (Document Word) */}
+            <div className="max-w-2xl mx-auto text-left font-heading italic text-lg md:text-xl text-texte-doux leading-relaxed space-y-4">
+              <p>Il y a des moments où la vie nous invite à nous arrêter.</p>
+              <p>
+                Parce que quelque chose ne nous convient plus, parce qu&apos;une
+                relation, une séparation, une épreuve ou une transition bouscule
+                nos repères. Parfois aussi, après avoir beaucoup compris et
+                traversé, une question nouvelle surgit :
+              </p>
+              <p className="text-center font-semibold text-violet my-4">
+                « Comment ai-je profondément envie de vivre maintenant ? »
+              </p>
+              <p>
+                <span className="font-semibold not-italic text-texte">
+                  CLAIE DES SENS
+                </span>{" "}
+                accompagne, femmes, hommes, adolescents, couples, familles et
+                futurs parents afin que vous trouviez un appui pour franchir les
+                passages de l&apos;existence.
+              </p>
+              <p>
+                Cet espace n&apos;est pas là pour vous apprendre qui devenir. Il
+                est là pour vous aider à retrouver assez de sécurité, de
+                conscience et de liberté intérieure pour choisir, vous-même, qui
+                vous souhaitez être et comment vous souhaitez vivre.
+              </p>
+            </div>
           </div>
         </section>
 
-        {/* SECTION IMAGE DE L'ASSOCIATION (LCP Optimisé) */}
+        {/* SECTION IMAGE DE L'ASSOCIATION */}
         <section className="w-full bg-white/50 border-y border-sauge-clair/30 py-16 px-4 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <div className="rounded-lg overflow-hidden shadow-xl border border-sauge-clair/50 bg-white">
@@ -65,9 +99,9 @@ export default function Home() {
                 height={1080}
                 className="w-full h-auto object-contain"
                 priority
-                fetchPriority="high" // Forcé pour Lighthouse
-                quality={85}
-                sizes="(max-width: 1024px) 100vw, 1024px"
+                fetchPriority="high"
+                quality={75}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1024px"
               />
             </div>
           </div>
@@ -78,7 +112,7 @@ export default function Home() {
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-16">
               <h2 className="text-3xl font-heading text-violet mb-6">
-                Notre cheminement
+                SE RENCONTRER • SE LIBÉRER • SE POSITIONNER • INCARNER • CRÉER
               </h2>
               <p className="text-texte-doux leading-relaxed max-w-3xl mx-auto">
                 Notre histoire fait partie de nous. Nos relations, notre
@@ -93,8 +127,8 @@ export default function Home() {
                   la suite.
                 </strong>
                 <br />
-                Chez CLAIE DES SENS, les accompagnements proposent
-                d&apos;avancer par étapes, chacune à son rythme.
+                L&apos;association CLAIE DES SENS propose par ses prises en
+                charge d&apos;avancer par étape, chacune à son rythme.
               </p>
             </div>
 
@@ -106,10 +140,11 @@ export default function Home() {
                 <p className="text-texte-doux leading-relaxed">
                   Prenez le temps de regarder ce qui est là, aujourd&apos;hui,
                   sans détour. Reconnaissez vos émotions, vos besoins, vos
-                  valeurs, vos limites, vos façons de fonctionner. Et aussi les
-                  répétitions qui, parfois, continuent de jouer leur partition
-                  dans votre vie. Se rencontrer d&apos;abord, avant de vouloir
-                  se transformer.
+                  valeurs, vos limites, vos façons de fonctionner, vos
+                  blessures, votre chemin parcouru. Et aussi les répétitions
+                  qui, parfois, continuent de jouer leur partition dans votre
+                  vie. Se rencontrer d&apos;abord, avant de vouloir se
+                  transformer.
                 </p>
               </div>
 
@@ -206,66 +241,95 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION L'APPROCHE */}
+        {/* SECTION L'APPROCHE & L'ESPACE */}
         <section className="py-24 px-6 lg:px-8 bg-violet/5 border-y border-violet/10">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-heading text-violet mb-8 text-center md:text-left">
-              UNE APPROCHE GLOBALE ET HUMAINE
-            </h2>
-            <div className="text-texte-doux leading-relaxed space-y-4 text-lg">
-              <p>
-                Chacun arrive avec son histoire, son rythme, ses besoins, sa
-                sensibilité. Il n&apos;y a pas de chemin identique pour tous.
-              </p>
-              <p>
-                Mon accompagnement s&apos;appuie sur plusieurs dimensions,
-                choisies selon la personne et ce qu&apos;elle traverse :
-              </p>
-              <p>
-                L&apos;écoute et la parole, la conscience émotionnelle et
-                corporelle, la relation, la pleine conscience, les pratiques
-                énergétiques quand elles ont leur place, les temps
-                d&apos;intégration, les expériences individuelles et
-                collectives, et la dimension spirituelle pour qui souhaite
-                l&apos;explorer.
-              </p>
-              <p className="font-semibold text-texte mt-6">
-                L&apos;outil ne dirige pas. La personne reste au centre.
-              </p>
+          <div className="max-w-4xl mx-auto space-y-16">
+            <div>
+              <h2 className="text-3xl font-heading text-violet mb-8 text-center md:text-left">
+                UNE APPROCHE GLOBALE ET HUMAINE
+              </h2>
+              <div className="text-texte-doux leading-relaxed space-y-4 text-lg">
+                <p>
+                  Chacun arrive avec son histoire, son rythme, ses besoins, sa
+                  sensibilité. Il n&apos;y a pas de chemin identique pour tous.
+                </p>
+                <p>
+                  Nos accompagnements s&apos;appuient sur plusieurs critères
+                  selon la personne et ce qu&apos;elle traverse :
+                </p>
+                <p>
+                  L&apos;écoute et la parole, la conscience émotionnelle et
+                  corporelle, la relation, la pleine conscience et diverses
+                  pratiques d&apos;arts créatifs quand elles ont leur place, les
+                  temps d&apos;intégration, les expériences individuelles et
+                  collectives, et la dimension spirituelle pour qui souhaite
+                  l&apos;explorer.
+                </p>
+                <p className="font-semibold text-texte mt-6">
+                  L&apos;outil ne dirige pas. La personne reste au centre.
+                </p>
+              </div>
+            </div>
+
+            <div className="pt-12 border-t border-violet/20">
+              <h2 className="text-3xl font-heading text-violet mb-8 text-center md:text-left">
+                UN ESPACE À RESPECTER ET À PRÉSERVER
+              </h2>
+              <div className="text-texte-doux leading-relaxed space-y-4 text-lg">
+                <p>
+                  L&apos;association CLAIE DES SENS est un espace pensé pour que
+                  chacun puisse se poser, se libérer, respirer, se rencontrer et
+                  avancer, dans une ambiance à la fois respectueuse et
+                  sécurisante.
+                </p>
+                <p>
+                  Un espace prend vie par la manière dont on l&apos;habite.
+                  Courtoisie, discrétion, bienveillance, responsabilité,
+                  conscience de l&apos;autre : ces principes simples sont le
+                  socle de notre quotidien.
+                </p>
+                <p>
+                  Que vous veniez pour quelques heures, un week-end ou un séjour
+                  plus long, nous vous invitons à entrer dans cet esprit.
+                  C&apos;est ensemble que nous protégeons la sécurité,
+                  l&apos;harmonie et la qualité de présence du lieu.
+                </p>
+                <p>
+                  Pour garder des échanges proches et profonds, nous limitons
+                  volontairement le nombre de participants aux rencontres
+                  collectives.
+                </p>
+              </div>
             </div>
           </div>
         </section>
 
-        {/* SECTION L&apos;ENGAGEMENT */}
+        {/* SECTION L'ENGAGEMENT */}
         <section className="py-24 px-6 lg:px-8 bg-fond">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-heading text-texte mb-8 text-center md:text-left">
-              MA PRÉSENCE, MON ENGAGEMENT
+              NOTRE PRÉSENCE. NOTRE ENGAGEMENT
             </h2>
             <div className="text-texte-doux leading-relaxed space-y-6 text-lg">
-              <p>
-                Je ne veux plus réduire mon accompagnement à une liste de
-                méthodes ou à mon propre parcours. Ce que mon chemin m&apos;a
-                appris tient en une phrase :{" "}
-                <strong className="text-texte">
-                  on peut reconnaître son histoire sans rester enfermé dedans.
-                </strong>
+              <p className="font-semibold text-texte">
+                « On peut reconnaître son histoire sans rester enfermé dedans ».
               </p>
 
               <p>
-                J&apos;accompagne les femmes et les hommes dans ces passages où
+                Nous accompagnons les femmes et les hommes dans ces passages où
                 quelque chose demande à être rencontré, compris, libéré, ou
-                simplement choisi autrement. Mon engagement repose sur quelques
-                principes simples : présence, discernement, responsabilité,
-                respect, conscience, liberté.
+                simplement choisi autrement. Notre engagement repose sur
+                quelques principes simples : présence, discernement,
+                responsabilité, respect, conscience, liberté.
               </p>
 
               <p>
-                Je ne suis pas là pour décider à votre place, ni pour vous dire
-                qui devenir. Je suis là pour tenir un espace assez juste, assez
-                sûr, assez conscient, pour que vous puissiez entendre ce qui
-                vous appartient vraiment, retrouver votre capacité de choisir et
-                reprendre votre place dans votre propre vie.
+                Nous ne sommes pas là pour décider à votre place, ni pour vous
+                dire qui devenir. Nous sommes là pour tenir un espace assez
+                juste, assez sûr, assez conscient, assez sécure pour que vous
+                puissiez entendre ce qui vous appartient vraiment, retrouver
+                votre capacité de choisir et reprendre votre place dans votre
+                propre vie.
               </p>
 
               <p>
@@ -313,7 +377,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION APPEL À L&apos;ACTION - Les Livres */}
+        {/* SECTION APPEL À L'ACTION - Les Livres */}
         <section className="py-20 px-6 lg:px-8 bg-violet text-fond text-center">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-3xl font-heading mb-6 text-white">

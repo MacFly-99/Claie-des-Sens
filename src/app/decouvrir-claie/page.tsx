@@ -13,6 +13,9 @@ export const metadata: Metadata = {
 };
 
 export default function DecouvrirClaie() {
+  const citation = "DEMAIN, IL SERA TROP TARD POUR VIVRE AUJOURD'HUI !";
+  const words = citation.split(" ");
+
   return (
     <div className="flex flex-col min-h-screen">
       {/* SECTION HERO avec la citation */}
@@ -23,13 +26,24 @@ export default function DecouvrirClaie() {
             <Breadcrumb items={[{ label: "Découvrir Claie" }]} />
           </div>
 
-          <h1 className="text-5xl font-heading tracking-tight text-texte sm:text-6xl mb-8">
+          <h1 className="text-5xl font-heading tracking-tight text-texte sm:text-6xl mb-10">
             Découvrir <span className="text-dore italic">Claie</span>
           </h1>
 
-          <div className="bg-dore/10 border border-dore/30 py-6 px-4 md:px-12 rounded-sm mb-8 inline-block transform -rotate-1 shadow-sm">
-            <p className="text-xl md:text-2xl font-heading text-dore-fonce uppercase tracking-wider font-semibold">
-              DEMAIN, IL SERA TROP TARD POUR VIVRE AUJOURD&apos;HUI !
+          {/* LA CITATION AVEC EFFET DE GROSSISSEMENT PROGRESSIF PAR MOT */}
+          <div className="bg-[#F8F3E9] border border-dore/30 py-8 px-4 md:px-12 rounded-sm mb-12 inline-block transform -rotate-1 shadow-sm max-w-full w-full">
+            <p className="font-heading text-dore-fonce uppercase tracking-widest font-semibold flex flex-wrap justify-center items-center gap-x-3 gap-y-2 leading-tight">
+              {words.map((word, index) => (
+                <span
+                  key={index}
+                  style={{
+                    fontSize: `${1.2 + index * 0.22}rem`,
+                    display: "inline-block",
+                  }}
+                >
+                  {word}
+                </span>
+              ))}
             </p>
           </div>
 
@@ -232,7 +246,68 @@ export default function DecouvrirClaie() {
         </div>
       </section>
 
-      {/* SECTION APPEL À L&apos;ACTION */}
+      {/* NOUVELLE SECTION : L'INVITATION AU VOYAGE (Mise à jour avec le doc Word) */}
+      <section className="py-24 px-6 lg:px-8 bg-fond">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl font-heading text-violet mb-8 text-center md:text-left">
+            Et si votre voyage commençait aujourd&apos;hui ?
+          </h2>
+
+          <div className="text-texte-doux leading-relaxed space-y-6 text-lg">
+            <p>
+              Chaque parcours est unique. Nous serons à vos côtés pour vivre :
+            </p>
+
+            <ul className="space-y-4 list-none pl-0">
+              <li className="relative pl-6">
+                <span className="absolute left-0 top-2 w-2 h-2 bg-dore rounded-full"></span>
+                <strong className="text-texte">
+                  Soin vibratoire et énergétique :
+                </strong>{" "}
+                relâcher les tensions, s&apos;accorder une pause douce, revenir
+                à soi.
+              </li>
+              <li className="relative pl-6">
+                <span className="absolute left-0 top-2 w-2 h-2 bg-dore rounded-full"></span>
+                <strong className="text-texte">Suivi personnalisé :</strong> un
+                accompagnement sur mesure pour traverser une étape de vie,
+                retrouver de l&apos;élan et en faire un point de départ.
+              </li>
+              <li className="relative pl-6">
+                <span className="absolute left-0 top-2 w-2 h-2 bg-dore rounded-full"></span>
+                <strong className="text-texte">Stage thématique :</strong> des
+                temps de partage (groupes de paroles), entre adultes ou en
+                famille, un espace où relâcher les tensions pour retrouver son
+                souffle.
+              </li>
+              <li className="relative pl-6">
+                <span className="absolute left-0 top-2 w-2 h-2 bg-dore rounded-full"></span>
+                <strong className="text-texte">Sortie culturelle</strong>
+              </li>
+            </ul>
+
+            <div className="pt-4 space-y-2">
+              <p className="font-semibold text-texte text-xl">
+                Tout commence par un premier pas.
+              </p>
+              <p>
+                Enfants, parents, curieux et cœurs fatigués : Ici, il y a une
+                place pour chacun.
+              </p>
+            </div>
+          </div>
+
+          {/* La belle phrase d'accroche finale */}
+          <div className="mt-16 bg-white/50 border border-sauge-clair/40 p-8 md:p-12 rounded-sm text-center">
+            <p className="font-heading text-2xl md:text-3xl italic text-texte leading-relaxed max-w-2xl mx-auto">
+              Un espace où l&apos;on peut se transformer, se révéler et prendre
+              pleinement sa place dans sa propre existence.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION APPEL À L'ACTION */}
       <section className="py-20 px-6 lg:px-8 bg-violet text-fond text-center">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl font-heading mb-6 text-white">
@@ -247,7 +322,7 @@ export default function DecouvrirClaie() {
             <Button
               href="/contact"
               variant="primary"
-              className="bg-dore hover:bg-dore-fonce text-texte w-full sm:w-auto"
+              className="bg-dore hover:bg-dore-fonce text-white w-full sm:w-auto"
             >
               Me contacter
             </Button>
