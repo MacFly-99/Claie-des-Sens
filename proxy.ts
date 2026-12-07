@@ -7,9 +7,9 @@ export function proxy(request: NextRequest) {
 
   const cspHeader = `
     default-src 'self';
-    script-src 'self' 'nonce-${nonce}' 'strict-dynamic'${isDev ? " 'unsafe-eval'" : ""};
-    style-src 'self' 'nonce-${nonce}';
-    img-src 'self' blob: data:;
+    script-src 'self' 'nonce-${nonce}' 'strict-dynamic' ${isDev ? "'unsafe-eval'" : ""} https://va.vercel-scripts.com;
+    style-src 'self' 'nonce-${nonce}' https://fonts.googleapis.com;
+    img-src 'self' blob: data: https://www.claiedessens.com;
     font-src 'self' https://fonts.gstatic.com;
     object-src 'none';
     base-uri 'self';
@@ -35,26 +35,11 @@ export function proxy(request: NextRequest) {
     },
   });
 
+  // On ne définit QUE le CSP ici pour éviter les conflits avec next.config.ts
   response.headers.set(
     "Content-Security-Policy",
     contentSecurityPolicyHeaderValue,
   );
-  response.headers.set("X-Content-Type-Options", "nosniff");
-  response.headers.set("X-Frame-Options", "DENY");
-  response.headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
-  response.headers.set(
-    "Permissions-Policy",
-    "camera=(), microphone=(), geolocation=(), interest-cohort=()",
-  );
-  response.headers.set(
-    "Strict-Transport-Security",
-    "max-age=31536000; includeSubDomains; preload",
-  );
-  response.headers.set("X-XSS-Protection", "0");
-
-  // Nouveaux en-têtes de sécurité Cross-Origin
-  response.headers.set("Cross-Origin-Opener-Policy", "same-origin");
-  response.headers.set("Cross-Origin-Resource-Policy", "same-origin");
 
   return response;
 }
