@@ -35,16 +35,9 @@ export function proxy(request: NextRequest) {
     },
   });
 
-  // On définit le CSP et les autres en-têtes dynamiques ici
   response.headers.set(
     "Content-Security-Policy",
     contentSecurityPolicyHeaderValue,
-  );
-
-  // Ajout d'un en-tête pour éviter le cache du CDN sur les pages dynamiques
-  response.headers.set(
-    "Cache-Control",
-    "private, no-cache, no-store, max-age=0, must-revalidate",
   );
 
   return response;
