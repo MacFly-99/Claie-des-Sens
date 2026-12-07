@@ -13,67 +13,62 @@ export const metadata: Metadata = {
 };
 
 export default function Livres() {
+  // Lien exact fourni par le client
+  const amazonUrl =
+    "https://www.amazon.com/stores/Claie-Aventur/author/B00EZMNFJM?ref=ap_rdr&shoppingPortalEnabled=true&ccs_id=4a35d968-bb24-4146-996f-2eaa452c893f";
+
   const livres = [
     {
       titre: "L'infanticide ratée",
       fichier: "l-infanticide-rate.webp",
-      amazonUrl: "#",
       description:
         "Une plongée bouleversante dans les méandres de l'âme humaine.",
     },
     {
       titre: "Journal d'une mère",
       fichier: "journal-d-une-mere.webp",
-      amazonUrl: "#",
       description:
         "Un témoignage poignant sur la maternité, ses joies et ses épreuves.",
     },
     {
       titre: "Mon combat",
       fichier: "mon-combat.webp",
-      amazonUrl: "#",
       description:
         "Le récit d'un cheminement personnel vers la liberté et la guérison.",
     },
     {
       titre: "Feminessences",
       fichier: "feminessences.webp",
-      amazonUrl: "#",
       description:
         "Un recueil poétique et intime sur l'essence de la féminité.",
     },
     {
       titre: "Au-delà de moi",
       fichier: "au-dela-de-moi.webp",
-      amazonUrl: "#",
       description:
         "Une réflexion profonde sur le dépassement de soi et la quête de sens.",
     },
     {
       titre: "Souffle de vie",
       fichier: "souffle-de-vie.webp",
-      amazonUrl: "#",
       description:
         "Des mots pour inspirer, respirer et retrouver l'énergie vitale.",
     },
     {
       titre: "Un pas à la fois",
       fichier: "un-pas-a-la-fois.webp",
-      amazonUrl: "#",
       description:
         "Une invitation à avancer à son propre rythme sur le chemin de la vie.",
     },
     {
       titre: "À l'aube de mon cœur",
       fichier: "a-l-aube-de-mon-coeur.webp",
-      amazonUrl: "#",
       description:
         "Un voyage au cœur des émotions et de la reconstruction de soi.",
     },
     {
       titre: "De feu, de flamme, femme",
       fichier: "de-feu-de-flamme-femme.webp",
-      amazonUrl: "#",
       description: "Un hommage à la force et à la résilience des femmes.",
     },
   ];
@@ -112,7 +107,7 @@ export default function Livres() {
                     fill
                     className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    quality={80}
+                    quality={75}
                   />
                   <div className="absolute inset-0 bg-texte/0 group-hover:bg-texte/10 transition-colors duration-300"></div>
                 </div>
@@ -125,9 +120,9 @@ export default function Livres() {
                     {livre.description}
                   </p>
 
-                  {/* Bouton Amazon avec texte blanc pour le contraste */}
+                  {/* Bouton Amazon avec lien exact */}
                   <a
-                    href={livre.amazonUrl}
+                    href={amazonUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center w-full px-4 py-3 bg-dore border border-dore/30 text-white text-sm font-medium rounded-sm hover:bg-dore-fonce transition-colors"

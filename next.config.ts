@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  productionBrowserSourceMaps: true, // Active les source maps pour Lighthouse
+  productionBrowserSourceMaps: false, // On désactive les source maps en prod pour alléger le JS
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -14,7 +14,8 @@ const nextConfig: NextConfig = {
     },
   },
   images: {
-    qualities: [75, 80, 85],
+    qualities: [75, 80, 85], // On garde la flexibilité
+    formats: ["image/avif", "image/webp"], // Force les formats modernes
   },
   async headers() {
     return [
