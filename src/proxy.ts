@@ -2,23 +2,25 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
 export function proxy(request: NextRequest) {
-  // Génère un nonce unique pour chaque requête (compatible Edge Runtime)
+  // Nonce unique par requête (compatible Edge Runtime)
   const nonce = btoa(crypto.randomUUID());
   const isDev = process.env.NODE_ENV === "development";
 
-  // En développement, 'unsafe-eval' est nécessaire pour React.
-  // En production, on utilise uniquement le nonce et 'strict-dynamic'.
+  // - script-src : nonce + strict-dynamic, SANS 'unsafe-inline' (requis pour le A+).
+  //   'unsafe-eval' uniquement en dev (React).
+  // - style-src : 'unsafe-inline' conservé pour les attributs style="" de React.
   const cspHeader = `
     default-src 'self';
-    script-src 'self' 'nonce-${nonce}' 'strict-dynamic' ${isDev ? "'unsafe-eval'" : ""};
-    style-src 'self' 'nonce-${nonce}' https://fonts.googleapis.com;
+    script-src 'self' 'nonce-${nonce}' 'strict-dynamic' https://va.vercel-scripts.com${isDev ? " 'unsafe-eval'" : ""};
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
     img-src 'self' blob: data: https://www.claiedessens.com;
     font-src 'self' https://fonts.gstatic.com;
+    connect-src 'self' https://va.vercel-scripts.com;
     object-src 'none';
     base-uri 'self';
     form-action 'self';
     frame-ancestors 'none';
-    upgrade-insecure-requests;
+    ${isDev ? "" : "upgrade-insecure-requests;"}
   `;
 
   const contentSecurityPolicyHeaderValue = cspHeader
@@ -46,6 +48,13 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
+    {
+      source:
+        "/((?!api|_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|webmanifest)$).*)",
+      missing: [
+        { type: "header", key: "next-router-prefetch" },
+        { type: "header", key: "purpose", value: "prefetch" },
+      ],
+    },
   ],
 };

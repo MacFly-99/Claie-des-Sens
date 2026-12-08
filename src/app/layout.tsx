@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import "./globals.css";
 
+// Rendu dynamique obligatoire : le nonce CSP change à chaque requête
 export const dynamic = "force-dynamic";
 
 const cormorant = Cormorant_Garamond({
