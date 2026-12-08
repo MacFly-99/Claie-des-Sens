@@ -2,9 +2,12 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
 export function proxy(request: NextRequest) {
+  // Génère un nonce unique pour chaque requête (compatible Edge Runtime)
   const nonce = btoa(crypto.randomUUID());
   const isDev = process.env.NODE_ENV === "development";
 
+  // En développement, 'unsafe-eval' est nécessaire pour React.
+  // En production, on utilise uniquement le nonce et 'strict-dynamic'.
   const cspHeader = `
     default-src 'self';
     script-src 'self' 'nonce-${nonce}' 'strict-dynamic' ${isDev ? "'unsafe-eval'" : ""};
