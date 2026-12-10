@@ -3,8 +3,8 @@ import Image from "next/image";
 
 export default function Footer() {
   const navigation = [
-    { name: "L'Univers", href: "/" },
-    { name: "Découvrir Claie", href: "/decouvrir-claie" },
+    { name: "Notre Mission", href: "/" },
+    { name: "Mots de la Présidente", href: "/mots-de-la-presidente" },
     { name: "Les Livres", href: "/livres" },
     { name: "Contact", href: "/contact" },
   ];

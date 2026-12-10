@@ -43,11 +43,11 @@ export default function Home() {
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-16">
               <Button
-                href="/decouvrir-claie"
+                href="/mots-de-la-presidente"
                 variant="secondary"
                 className="w-full sm:w-auto"
               >
-                Découvrir Claie
+                Mots de la Présidente
               </Button>
               <Button
                 href="/contact"

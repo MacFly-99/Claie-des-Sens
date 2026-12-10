@@ -4,11 +4,11 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Découvrir Claie",
+  title: "Mots de la Présidente",
   description:
-    "Découvrez le parcours, la philosophie et l'engagement de Claie Aventur, fondatrice de l'association Claie des Sens. Un accompagnement humain et global.",
+    "Découvrez le parcours, la philosophie et l'engagement de l'association Claie des Sens. Un accompagnement humain et global.",
   alternates: {
-    canonical: "/decouvrir-claie",
+    canonical: "/mots-de-la-presidente",
   },
 };
 
@@ -23,7 +23,7 @@ export default function DecouvrirClaie() {
         <div className="mx-auto max-w-4xl">
           {/* Fil d'Ariane (aligné à gauche) */}
           <div className="text-left">
-            <Breadcrumb items={[{ label: "Découvrir Claie" }]} />
+            <Breadcrumb items={[{ label: "Mots de la Présidente" }]} />
           </div>
 
           <h1 className="text-5xl font-heading tracking-tight text-texte sm:text-6xl mb-10">
