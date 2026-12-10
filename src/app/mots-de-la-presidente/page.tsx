@@ -15,6 +15,8 @@ export const metadata: Metadata = {
 export default function DecouvrirClaie() {
   const citation = "DEMAIN, IL SERA TROP TARD POUR VIVRE AUJOURD'HUI !";
   const words = citation.split(" ");
+  const assoConnectLink =
+    "https://claie-des-sens.assoconnect.com/collect/description/780268-f-adhesion-annuelle";
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -48,10 +50,28 @@ export default function DecouvrirClaie() {
             </p>
           </div>
 
-          <p className="text-lg leading-8 text-texte-doux max-w-2xl mx-auto">
+          <p className="text-lg leading-8 text-texte-doux max-w-2xl mx-auto mb-10">
             Fondatrice de l&apos;association Claie des Sens, je vous accompagne
             sur le chemin de la reconstruction et de la reconnexion à vous-même.
           </p>
+
+          {/* BOUTONS ADHESION */}
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Button
+              href="/contact"
+              variant="outline"
+              className="w-full sm:w-auto"
+            >
+              Prendre contact
+            </Button>
+            <Button
+              href={assoConnectLink}
+              variant="primary"
+              className="w-full sm:w-auto bg-sauge hover:bg-sauge-clair text-texte flex items-center justify-center gap-2 border border-sauge-clair"
+            >
+              Adhérer à l&apos;association
+            </Button>
+          </div>
         </div>
       </section>
 
@@ -124,7 +144,7 @@ export default function DecouvrirClaie() {
         </div>
       </section>
 
-      {/* NOUVELLE SECTION : LE CHEMIN */}
+      {/* LE CHEMIN */}
       <section className="py-24 px-6 lg:px-8 bg-fond">
         <div className="max-w-4xl mx-auto">
           <div className="space-y-8 text-texte-doux leading-relaxed text-lg text-center md:text-left">
@@ -267,7 +287,7 @@ export default function DecouvrirClaie() {
         </div>
       </section>
 
-      {/* NOUVELLE SECTION : L'INVITATION AU VOYAGE (Mise à jour avec le doc Word) */}
+      {/* L'INVITATION AU VOYAGE */}
       <section className="py-24 px-6 lg:px-8 bg-fond">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-heading text-violet mb-8 text-center md:text-left">
@@ -330,7 +350,7 @@ export default function DecouvrirClaie() {
 
       {/* SECTION APPEL À L'ACTION */}
       <section className="py-20 px-6 lg:px-8 bg-violet text-fond text-center">
-        <div className="max-w-3xl mx-auto">
+        <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-heading mb-6 text-white">
             Envie d&apos;échanger ?
           </h2>
@@ -339,7 +359,7 @@ export default function DecouvrirClaie() {
             accompagné(e) ou si vous avez des questions, n&apos;hésitez pas à me
             contacter directement.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button
               href="/contact"
               variant="primary"
@@ -353,6 +373,14 @@ export default function DecouvrirClaie() {
               className="border-white text-white hover:bg-white hover:text-violet w-full sm:w-auto"
             >
               Découvrir mes livres
+            </Button>
+            {/* BOUTON ADHÉSION */}
+            <Button
+              href={assoConnectLink}
+              variant="primary"
+              className="w-full sm:w-auto bg-sauge hover:bg-sauge-clair text-texte"
+            >
+              Adhérer à l&apos;association
             </Button>
           </div>
         </div>
