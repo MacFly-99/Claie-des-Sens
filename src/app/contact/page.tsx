@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/ui/Breadcrumb";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -12,6 +13,9 @@ export const metadata: Metadata = {
 };
 
 export default function Contact() {
+  const assoConnectLink =
+    "https://claie-des-sens.assoconnect.com/collect/description/780268-f-adhesion-annuelle";
+
   return (
     <div className="flex flex-col min-h-screen">
       {/* SECTION HERO */}
@@ -33,8 +37,9 @@ export default function Contact() {
 
       {/* GRILLE DE CONTACT */}
       <section className="py-16 px-6 lg:px-8 bg-violet/5 border-b border-violet/10 grow">
-        <div className="max-w-4xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="max-w-6xl mx-auto">
+          {/* Modification de la grille en 3 colonnes */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* CARTE EMAIL */}
             <a
               href="mailto:contact.claiedessens@gmail.com"
@@ -58,7 +63,7 @@ export default function Contact() {
               <h2 className="text-2xl font-heading text-texte mb-2">
                 Par courriel
               </h2>
-              <p className="text-texte-doux font-medium">
+              <p className="text-texte-doux font-medium break-all text-sm">
                 contact.claiedessens@gmail.com
               </p>
               <p className="text-xs text-violet font-semibold mt-4 group-hover:underline">
@@ -95,8 +100,33 @@ export default function Contact() {
               </p>
             </a>
 
+            {/* NOUVELLE CARTE ADHÉSION */}
+            <a
+              href={assoConnectLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group bg-sauge/10 p-8 rounded-sm shadow-sm border border-sauge/40 hover:border-sauge transition-all duration-300 flex flex-col items-center text-center"
+            >
+              <div className="w-16 h-16 bg-white text-texte rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform p-2 shadow-sm border border-sauge-clair">
+                <Image
+                  src="/images/adhesion/logo-assoconnect.webp"
+                  alt="AssoConnect"
+                  width={40}
+                  height={40}
+                  className="object-contain"
+                />
+              </div>
+              <h2 className="text-2xl font-heading text-texte mb-2">Adhérer</h2>
+              <p className="text-texte-doux font-medium text-sm mb-4">
+                Rejoignez l&apos;association et soutenez nos actions.
+              </p>
+              <p className="text-xs text-texte font-semibold mt-auto group-hover:underline">
+                Devenir membre
+              </p>
+            </a>
+
             {/* CARTE RESEAUX SOCIAUX */}
-            <div className="bg-white p-8 rounded-sm shadow-sm border border-violet/20 flex flex-col items-center text-center md:col-span-2">
+            <div className="bg-white p-8 rounded-sm shadow-sm border border-violet/20 flex flex-col items-center text-center md:col-span-3 mt-4">
               <div className="w-16 h-16 bg-violet/10 text-violet rounded-full flex items-center justify-center mb-6">
                 <svg
                   className="w-8 h-8"
@@ -179,7 +209,7 @@ export default function Contact() {
         </div>
       </section>
 
-      {/* NOUVELLE SECTION : INFORMATIONS PRATIQUES */}
+      {/* INFORMATIONS PRATIQUES */}
       <section className="py-24 px-6 lg:px-8 bg-sauge-clair/20 border-b border-sauge-clair/50">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">

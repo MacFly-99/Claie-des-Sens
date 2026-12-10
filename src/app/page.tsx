@@ -21,6 +21,9 @@ export default function Home() {
     ],
   };
 
+  const assoConnectLink =
+    "https://claie-des-sens.assoconnect.com/collect/description/780268-f-adhesion-annuelle";
+
   return (
     <>
       <script
@@ -41,7 +44,7 @@ export default function Home() {
               Passer de guérir son histoire à créer son existence
             </p>
 
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-16">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
               <Button
                 href="/mots-de-la-presidente"
                 variant="secondary"
@@ -55,6 +58,14 @@ export default function Home() {
                 className="w-full sm:w-auto"
               >
                 Prendre contact
+              </Button>
+              {/* BOUTON ADHÉSION SANS LOGO */}
+              <Button
+                href={assoConnectLink}
+                variant="primary"
+                className="w-full sm:w-auto bg-sauge hover:bg-sauge-clair text-texte flex items-center justify-center gap-2 border border-sauge-clair"
+              >
+                Adhérer
               </Button>
             </div>
 
@@ -103,6 +114,35 @@ export default function Home() {
                 quality={75}
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1024px"
               />
+            </div>
+
+            {/* BLOC TEXTE + QR CODE ADHÉSION */}
+            <div className="mt-10 flex flex-col md:flex-row items-center justify-between gap-8 bg-sauge/10 p-6 md:p-8 rounded-lg border border-sauge/30 shadow-sm">
+              <div className="flex-1 text-center md:text-left">
+                <h3 className="text-2xl font-heading mb-3 text-sauge">
+                  Rejoignez l&apos;aventure Claie des Sens
+                </h3>
+                <p className="text-texte-doux leading-relaxed text-sm md:text-base">
+                  En adhérant à notre association, vous soutenez nos actions et
+                  bénéficiez d&apos;un accès privilégié à nos ateliers et
+                  événements. Scannez le QR code ci-contre avec votre téléphone
+                  ou cliquez sur le bouton d&apos;adhésion pour nous rejoindre.
+                </p>
+              </div>
+              <div className="flex flex-col items-center">
+                <div className="bg-white p-2 rounded-md border border-sauge-clair shadow-sm">
+                  <Image
+                    src="/images/adhesion/qr-code-adhesion.webp"
+                    alt="QR Code pour adhérer à Claie des Sens"
+                    width={130}
+                    height={130}
+                    className="object-contain"
+                  />
+                </div>
+                <span className="text-xs text-texte font-semibold mt-2">
+                  Scannez pour adhérer
+                </span>
+              </div>
             </div>
           </div>
         </section>

@@ -9,6 +9,9 @@ export default function Footer() {
     { name: "Contact", href: "/contact" },
   ];
 
+  const assoConnectLink =
+    "https://claie-des-sens.assoconnect.com/collect/description/780268-f-adhesion-annuelle";
+
   return (
     <footer className="bg-fond border-t border-sauge-clair mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -29,11 +32,27 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Colonne 2 : Slogan & Copyright */}
-          <div className="flex flex-col items-center space-y-3 md:col-span-4 text-center px-4">
+          {/* Colonne 2 : Slogan, Adhésion & Copyright */}
+          <div className="flex flex-col items-center space-y-4 md:col-span-4 text-center px-4">
             <p className="text-sm font-heading tracking-widest text-texte uppercase">
               Accompagner - Guider - Transmettre
             </p>
+
+            {/* BLOC ADHÉSION */}
+            <div className="w-full max-w-xs p-4 bg-sauge/10 rounded-md border border-sauge/30 my-2 flex flex-col items-center">
+              <p className="text-sm font-heading text-texte font-semibold mb-3">
+                Rejoignez l&apos;association
+              </p>
+              <a
+                href={assoConnectLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center w-full px-4 py-2.5 bg-sauge hover:bg-sauge-clair text-texte text-sm font-medium rounded transition-colors shadow-sm"
+              >
+                Lien Adhésion
+              </a>
+            </div>
+
             <p className="text-xs text-texte-doux">© 2015 par Claie AVENTUR</p>
             <p className="text-xs text-texte-doux max-w-sm">
               « © CLAIE DES SENS - Tous droits réservés. Toute reproduction ou
