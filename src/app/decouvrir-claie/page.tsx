@@ -27,7 +27,8 @@ export default function DecouvrirClaie() {
           </div>
 
           <h1 className="text-5xl font-heading tracking-tight text-texte sm:text-6xl mb-10">
-            Découvrir <span className="text-dore italic">Claie</span>
+            Quelques mots de la{" "}
+            <span className="text-dore italic">Présidente</span>
           </h1>
 
           {/* LA CITATION AVEC EFFET DE GROSSISSEMENT PROGRESSIF PAR MOT */}
@@ -72,37 +73,52 @@ export default function DecouvrirClaie() {
           {/* Texte de présentation */}
           <div className="space-y-6 text-texte-doux leading-relaxed text-lg">
             <h2 className="text-3xl font-heading text-violet mb-6">
-              Mon parcours, ma vocation
+              Notre parcours, notre vocation
             </h2>
 
             <p className="font-medium text-texte">
-              Ici, chaque histoire a sa place. Femme, homme, parent ou toute la
-              famille : cet espace vous appartient.
-            </p>
-            <p>
               Je m&apos;appelle Claie AVENTUR, avec l&apos;association Claie des
               Sens, j&apos;ai imaginé un lieu qui donne de l&apos;énergie et
-              aide le corps, le cœur et l&apos;esprit à avancer, dans le
-              Valromey.
+              aide le corps, le cœur et l&apos;esprit à sortir des situations
+              difficiles, dans le Valromey.
             </p>
             <p>
-              Mon rôle : faire le lien entre là où vous en êtes et là où vous
-              voulez aller. Ma façon de travailler tient en une phrase : vous
-              accompagner pas à pas, pour revenir à l&apos;essentiel, à vos sens
-              et à votre équilibre.
+              Engagée au sein de l&apos;humanité depuis plus de vingt ans,
+              j&apos;ai donné naissance à une structure qui reflétait
+              l&apos;aide dont j&apos;avais besoin à des moments graves,
+              traversant des situations fragiles au cours de mon existence.
             </p>
             <p>
-              Depuis plus de dix ans, j&apos;accompagne les femmes et les hommes
-              qui traversent des périodes de fragilité, de bouleversement ou qui
-              ressentent le besoin profond de se reconnecter à leur essence.
+              Mes écrits partagent en toute simplicité les traumatismes
+              d&apos;une naissance bousculée, les maltraitances infantiles, les
+              violences conjugales mais aussi la force de se choisir et de
+              croire en des jours meilleurs après des ruptures de vies
+              violentes.
             </p>
             <p>
-              Mon propre chemin de guérison et de transformation m&apos;a
-              conduite à créer{" "}
-              <strong className="text-texte">Claie des Sens</strong> en 2013.
-              J&apos;y ai rassemblé des approches complémentaires pour offrir un
-              espace sécurisant, où l&apos;écoute et la bienveillance sont au
-              cœur de chaque rencontre.
+              En considérant mon état psychologique, émotionnel, financier et
+              social j&apos;ai fait naître ce qui pourrait faire la différence
+              au sein de l&apos;humanité.
+            </p>
+            <p>
+              Une structure prenant en considération l&apos;humain dans sa
+              globalité pour lui venir en aide.
+            </p>
+            <p>
+              De l&apos;année 2013 à aujourd&apos;hui nous prenions en charge
+              des femmes victimes de violences.
+            </p>
+            <p>
+              Ayant évolué et grandi mon regard au sein de notre société,
+              j&apos;ai alors décidé de mettre à profit mes expériences, mes
+              connaissances, mon professionnalisme et mes atouts pour
+              restructurer et faire bénéficier à un plus large public nos
+              actions d&apos;aide.
+            </p>
+            <p>
+              En rassemblant des approches complémentaires pour offrir un espace
+              sécurisant, où l&apos;écoute et la bienveillance sont au cœur de
+              chaque rencontre.
             </p>
           </div>
         </div>
@@ -113,20 +129,30 @@ export default function DecouvrirClaie() {
         <div className="max-w-4xl mx-auto">
           <div className="space-y-8 text-texte-doux leading-relaxed text-lg text-center md:text-left">
             <p>
-              Mes voyages, ceux que j&apos;ai faits dans le monde et ceux que
-              j&apos;ai faits en moi, m&apos;ont appris des choses et m&apos;ont
-              fait passer par des étapes décisives. Rien n&apos;a compté autant
-              que le travail que j&apos;ai décidé d&apos;entreprendre sur
-              moi-même. Pas un travail de surface. Une descente dans ce que
-              j&apos;ai de plus profond, là où les blessures sont enfouies.
-              J&apos;ai appris à les regarder, à les comprendre, à les défaire,
-              à les soigner.
+              Aujourd&apos;hui, je peux affirmer que si un accompagnement, une
+              prise en charge sont élaborés avec finesse et discernement, le
+              chemin de la liberté s&apos;ouvre à celui/celle qui
+              n&apos;attendait qu&apos;une main tendue pour retrouver le sens à
+              la vie loin des fracas l&apos;ayant figé, blessé, stoppé dans son
+              élan de vie. Rien n&apos;a compté autant que le travail que
+              j&apos;ai décidé d&apos;entreprendre sur moi-même pour comprendre
+              et dessiner la prise en charge de chacun au sein de
+              l&apos;association. Pas un travail de surface. Une descente dans
+              ce qui existe et mérite d&apos;être reconnu et respecter pour
+              s&apos;en libérer, là où les blessures sont enfouies. J&apos;ai
+              appris à les regarder, à les comprendre, à les défaire, à les
+              accepter.
             </p>
 
             <p className="font-heading text-2xl italic text-violet py-6 border-y border-violet/10 my-8">
               De ce chemin est née une conviction simple : nous avons toujours
               le choix. Guérir ou subir. Vivre sa vie pour de bon ou la
               supporter. Se rencontrer enfin ou continuer à se fuir.
+            </p>
+
+            <p className="font-semibold text-texte text-xl mt-10 text-center italic">
+              On ne traverse plus la vie en la subissant. On la choisit. On
+              l&apos;habite. On la vit, pleinement.
             </p>
 
             <p>
@@ -139,13 +165,8 @@ export default function DecouvrirClaie() {
               Se connaître, c&apos;est aussi reconnaître ce qui nous met en
               mouvement, honorer ses valeurs, rester fidèle à ce qui donne du
               sens à notre existence. Quand on arrête de lutter contre ce que
-              l&apos;on est, quelque chose s&apos;ouvre. Une porte discrète,
+              l&apos;on a vécu, quelque chose s&apos;ouvre. Une porte discrète,
               mais réelle.
-            </p>
-
-            <p className="font-semibold text-texte text-xl mt-10 text-center italic">
-              On ne traverse plus la vie en la subissant. On la choisit. On
-              l&apos;habite. On la vit, pleinement.
             </p>
           </div>
         </div>
@@ -156,7 +177,7 @@ export default function DecouvrirClaie() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-3xl font-heading text-violet mb-4">
-              Ma philosophie d&apos;accompagnement
+              Notre philosophie d&apos;accompagnement
             </h2>
             <p className="text-texte-doux max-w-2xl mx-auto">
               Parce que chaque histoire est unique, l&apos;accompagnement se
@@ -250,7 +271,7 @@ export default function DecouvrirClaie() {
       <section className="py-24 px-6 lg:px-8 bg-fond">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-heading text-violet mb-8 text-center md:text-left">
-            Et si votre voyage commençait aujourd&apos;hui ?
+            Et si aujourd&apos;hui était le commencement ?
           </h2>
 
           <div className="text-texte-doux leading-relaxed space-y-6 text-lg">
@@ -261,9 +282,7 @@ export default function DecouvrirClaie() {
             <ul className="space-y-4 list-none pl-0">
               <li className="relative pl-6">
                 <span className="absolute left-0 top-2 w-2 h-2 bg-dore rounded-full"></span>
-                <strong className="text-texte">
-                  Soin vibratoire et énergétique :
-                </strong>{" "}
+                <strong className="text-texte">Atelier de relaxation :</strong>{" "}
                 relâcher les tensions, s&apos;accorder une pause douce, revenir
                 à soi.
               </li>
@@ -275,14 +294,16 @@ export default function DecouvrirClaie() {
               </li>
               <li className="relative pl-6">
                 <span className="absolute left-0 top-2 w-2 h-2 bg-dore rounded-full"></span>
-                <strong className="text-texte">Stage thématique :</strong> des
-                temps de partage (groupes de paroles), entre adultes ou en
-                famille, un espace où relâcher les tensions pour retrouver son
-                souffle.
+                <strong className="text-texte">
+                  Stage - Groupe de parole :
+                </strong>{" "}
+                des temps de partage, entre adultes ou en famille, un espace où
+                relâcher les tensions pour retrouver son souffle.
+                (Proche-aidant, burn-out,...)
               </li>
               <li className="relative pl-6">
                 <span className="absolute left-0 top-2 w-2 h-2 bg-dore rounded-full"></span>
-                <strong className="text-texte">Sortie culturelle</strong>
+                <strong className="text-texte">Sorties culturelles</strong>
               </li>
             </ul>
 
