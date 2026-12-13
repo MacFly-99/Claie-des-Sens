@@ -7,10 +7,10 @@ describe("Header", () => {
     render(<Header />);
 
     expect(
-      screen.getByRole("link", { name: /l'univers/i }),
+      screen.getByRole("link", { name: /notre mission/i }),
     ).toBeInTheDocument();
     expect(
-      screen.getByRole("link", { name: /découvrir claie/i }),
+      screen.getByRole("link", { name: /mots de la présidente/i }),
     ).toBeInTheDocument();
     expect(
       screen.getByRole("link", { name: /les livres/i }),
