@@ -2,78 +2,24 @@ import { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "Grille tarifaire",
+  title: "Informations et Modalités",
   description:
-    "Consultez la grille tarifaire prévisionnelle des activités de l'association Claie des Sens pour l'année 2027.",
+    "Consultez les informations et modalités d'accueil de l'association Claie des Sens.",
   alternates: {
-    canonical: "/grille-tarifaire",
+    canonical: "/informations-et-modalites",
   },
 };
 
-export default function GrilleTarifaire() {
-  const tarifs = [
-    {
-      activite: "Entretien d'accueil et orientation (30-45 min)",
-      reference: "Gratuit",
-      solidaire: "Gratuit",
-    },
-    {
-      activite: "Accompagnement individuel (60-90 min)",
-      reference: "50 €",
-      solidaire: "15 à 30 €",
-    },
-    {
-      activite: "Accompagnement couple / famille (75–90 min)",
-      reference: "70 €",
-      solidaire: "25 à 45 €",
-    },
-    {
-      activite: "Cercle de parole ou atelier collectif (2 h)",
-      reference: "20 €",
-      solidaire: "5 à 10 €",
-    },
-    {
-      activite: "Atelier d'expression créative (2–3 h)",
-      reference: "25 €",
-      solidaire: "5 à 15 €",
-    },
-    {
-      activite: "Atelier thématique pour proches aidants (demi-journée)",
-      reference: "30 €",
-      solidaire: "10 à 20 €",
-    },
-    {
-      activite: "Journée collective d'accompagnement (hors repas)",
-      reference: "70 €",
-      solidaire: "20 à 40 €",
-    },
-    {
-      activite: "Stage collectif de deux jours (hors hébergement)",
-      reference: "130 €",
-      solidaire: "40 à 80 €",
-    },
-    {
-      activite: "Rencontre ou atelier en ligne (1 h 30–2 h)",
-      reference: "30 €",
-      solidaire: "10 à 20 €",
-    },
-    {
-      activite: "Conférence de sensibilisation associative",
-      reference: "Selon convention",
-      solidaire: "Gratuité possible",
-    },
-  ];
-
+export default function InformationsModalitesPage() {
   return (
     <div className="flex flex-col min-h-screen bg-fond">
       {/* SECTION HERO */}
       <section className="relative px-6 pt-24 pb-16 lg:px-8 bg-violet/5 border-b border-violet/10">
         <div className="max-w-4xl mx-auto">
-          <Breadcrumb items={[{ label: "Grille tarifaire" }]} />
+          <Breadcrumb items={[{ label: "Informations et Modalités" }]} />
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-heading tracking-tight text-texte mb-6">
-              Grille tarifaire prévisionnelle{" "}
-              <span className="text-violet italic">2027</span>
+              Informations et Modalités
             </h1>
             <p className="text-lg leading-8 text-texte-doux max-w-2xl mx-auto">
               Association Claie des Sens
@@ -139,45 +85,6 @@ export default function GrilleTarifaire() {
               Les informations recueillies sont traitées dans le respect de leur
               confidentialité.
             </p>
-          </div>
-
-          {/* Tableau des tarifs */}
-          <div className="bg-white rounded-sm shadow-sm border border-sauge-clair/40 overflow-hidden">
-            <div className="overflow-x-auto">
-              <table className="w-full text-left text-sm text-texte-doux">
-                <thead className="bg-violet text-white uppercase font-heading tracking-wider">
-                  <tr>
-                    <th scope="col" className="px-6 py-4">
-                      Activité / durée indicative
-                    </th>
-                    <th scope="col" className="px-6 py-4 text-center">
-                      Participation de référence
-                    </th>
-                    <th scope="col" className="px-6 py-4 text-center">
-                      Participation solidaire
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-sauge-clair/30">
-                  {tarifs.map((item, index) => (
-                    <tr
-                      key={index}
-                      className={index % 2 === 0 ? "bg-white" : "bg-fond/50"}
-                    >
-                      <td className="px-6 py-4 font-medium text-texte">
-                        {item.activite}
-                      </td>
-                      <td className="px-6 py-4 text-center text-violet font-semibold">
-                        {item.reference}
-                      </td>
-                      <td className="px-6 py-4 text-center text-dore-fonce font-semibold">
-                        {item.solidaire}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
           </div>
 
           {/* 3. Nature des accompagnements */}

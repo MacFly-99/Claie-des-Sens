@@ -8,13 +8,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: baseUrl,
       lastModified: new Date(),
       changeFrequency: "yearly",
-      priority: 1.0, // Page d'accueil : priorité maximale
+      priority: 1.0,
     },
     {
-      url: `${baseUrl}/decouvrir-claie`,
+      url: `${baseUrl}/notre-mission`,
       lastModified: new Date(),
       changeFrequency: "monthly",
-      priority: 0.8, // Page importante
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/mots-de-la-presidente`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
     },
     {
       url: `${baseUrl}/livres`,
@@ -29,22 +35,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/modalites-accueil`,
+      url: `${baseUrl}/livret-accueil`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.6,
     },
     {
-      url: `${baseUrl}/grille-tarifaire`,
+      url: `${baseUrl}/informations-et-modalites`,
       lastModified: new Date(),
-      changeFrequency: "yearly",
+      changeFrequency: "monthly",
       priority: 0.6,
     },
     {
       url: `${baseUrl}/mentions-legales`,
       lastModified: new Date(),
       changeFrequency: "yearly",
-      priority: 0.3, // Pages légales : priorité basse
+      priority: 0.3,
     },
     {
       url: `${baseUrl}/politique-de-confidentialite`,

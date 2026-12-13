@@ -30,11 +30,11 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "Claie des Sens | L'Univers Claie des Sens",
+    default: "Claie des Sens | Notre Mission",
     template: "%s | Claie des Sens",
   },
   description:
-    "Association Claie des Sens - Accompagner, guider, transmettre. Découvrez l'univers de Claie Aventur.",
+    "Association Claie des Sens - Accompagner, guider, transmettre. Découvrez l'univers de l'Association Claie des Sens.",
   metadataBase: new URL("https://www.claiedessens.com"),
   alternates: {
     canonical: "/",

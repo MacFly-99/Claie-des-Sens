@@ -217,20 +217,20 @@ export default function Contact() {
               Informations pratiques
             </h2>
             <p className="text-texte-doux text-lg">
-              Retrouvez toutes les modalités d&apos;accueil et les conditions
-              financières de l&apos;association.
+              Retrouvez toutes les informations et les modalités d&apos;accueil
+              de l&apos;association.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Bloc Livret - Entièrement cliquable */}
             <Link
-              href="/modalites-accueil"
+              href="/livret-accueil"
               className="group relative bg-white p-8 md:p-10 rounded-lg border border-sauge-clair/60 shadow-md hover:shadow-2xl hover:-translate-y-1 hover:border-violet transition-all duration-300 flex flex-col items-start overflow-hidden"
             >
               <div className="absolute top-0 left-0 w-full h-1 bg-violet transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
               <h3 className="text-2xl font-heading text-texte mb-4 group-hover:text-violet transition-colors">
-                Modalités d&apos;accueil
+                Livret d&apos;accueil
               </h3>
               <p className="text-texte-doux mb-8 grow leading-relaxed">
                 Découvrez le cadre de l&apos;accompagnement, les étapes du
@@ -255,21 +255,21 @@ export default function Contact() {
               </span>
             </Link>
 
-            {/* Bloc Tarifs - Entièrement cliquable */}
+            {/* Bloc Informations - Entièrement cliquable */}
             <Link
-              href="/grille-tarifaire"
+              href="/informations-modalites"
               className="group relative bg-white p-8 md:p-10 rounded-lg border border-sauge-clair/60 shadow-md hover:shadow-2xl hover:-translate-y-1 hover:border-dore transition-all duration-300 flex flex-col items-start overflow-hidden"
             >
               <div className="absolute top-0 left-0 w-full h-1 bg-dore transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
               <h3 className="text-2xl font-heading text-texte mb-4 group-hover:text-dore-fonce transition-colors">
-                Grille tarifaire 2027
+                Informations et Modalités
               </h3>
               <p className="text-texte-doux mb-8 grow leading-relaxed">
-                Consultez les propositions de participations aux frais pour les
-                différents accompagnements, ateliers et séjours.
+                Consultez les informations et modalités de l&apos;association
+                pour les différents accompagnements, ateliers et séjours.
               </p>
               <span className="inline-flex items-center text-sm font-semibold text-dore-fonce group-hover:text-dore transition-colors">
-                Consulter la grille tarifaire
+                Consulter les informations et modalités
                 <svg
                   className="ml-2 w-5 h-5 transform group-hover:translate-x-2 transition-transform"
                   fill="none"
