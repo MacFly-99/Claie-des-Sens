@@ -156,8 +156,8 @@ export default function Livres() {
           </h2>
           <p className="text-fond/80 mb-8">
             La lecture est un merveilleux premier pas. Si vous souhaitez être
-            accompagné(e) dans votre propre cheminement, je vous accueille avec
-            bienveillance.
+            accompagné(e) dans votre propre cheminement, nous vous accueillons
+            avec bienveillance.
           </p>
           <Link
             href="/contact"

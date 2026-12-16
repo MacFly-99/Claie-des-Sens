@@ -51,8 +51,9 @@ export default function DecouvrirClaie() {
           </div>
 
           <p className="text-lg leading-8 text-texte-doux max-w-2xl mx-auto mb-10">
-            Fondatrice de l&apos;association Claie des Sens, je vous accompagne
-            sur le chemin de la reconstruction et de la reconnexion à vous-même.
+            Fondatrice de l&apos;association Claie des Sens, nous vous
+            accompagnons sur le chemin de la reconstruction et de la reconnexion
+            à vous-même.
           </p>
 
           {/* BOUTONS ADHESION */}
@@ -278,9 +279,9 @@ export default function DecouvrirClaie() {
                 La transmission
               </h3>
               <p className="text-sm text-texte-doux leading-relaxed">
-                À travers les ateliers, les groupes de parole et les écrits, je
-                souhaite transmettre des clés de compréhension et des espaces de
-                liberté.
+                À travers les ateliers, les groupes de parole et les écrits,
+                nous souhaitons transmettre des clés de compréhension et des
+                espaces de liberté.
               </p>
             </div>
           </div>
@@ -356,8 +357,8 @@ export default function DecouvrirClaie() {
           </h2>
           <p className="text-fond/80 leading-relaxed mb-10 max-w-xl mx-auto">
             Chaque chemin est unique. Si vous ressentez le besoin d&apos;être
-            accompagné(e) ou si vous avez des questions, n&apos;hésitez pas à me
-            contacter directement.
+            accompagné(e) ou si vous avez des questions, n&apos;hésitez pas à
+            nous contacter directement.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button
@@ -365,7 +366,7 @@ export default function DecouvrirClaie() {
               variant="primary"
               className="bg-dore hover:bg-dore-fonce text-white w-full sm:w-auto"
             >
-              Me contacter
+              Nous contacter
             </Button>
             <Button
               href="/livres"

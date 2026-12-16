@@ -28,7 +28,7 @@ export default function Contact() {
             </h1>
             <p className="text-lg leading-8 text-texte-doux max-w-2xl mx-auto">
               Une question, un besoin d&apos;accompagnement ou simplement
-              l&apos;envie d&apos;échanger ? N&apos;hésitez pas à me joindre
+              l&apos;envie d&apos;échanger ? N&apos;hésitez pas à nous joindre
               directement via les coordonnées ci-dessous.
             </p>
           </div>
@@ -67,7 +67,7 @@ export default function Contact() {
                 contact.claiedessens@gmail.com
               </p>
               <p className="text-xs text-violet font-semibold mt-4 group-hover:underline">
-                M&apos;écrire un email
+                Nous écrire un email
               </p>
             </a>
 
@@ -96,11 +96,11 @@ export default function Contact() {
               </h2>
               <p className="text-texte-doux font-medium">+33 7 88 26 52 30</p>
               <p className="text-xs text-dore-fonce font-semibold mt-4 group-hover:underline">
-                M&apos;appeler
+                Nous appeler
               </p>
             </a>
 
-            {/* NOUVELLE CARTE ADHÉSION */}
+            {/* ADHÉSION */}
             <a
               href={assoConnectLink}
               target="_blank"
@@ -300,7 +300,7 @@ export default function Contact() {
             Les séances, ateliers et séjours se déroulent dans differents
             endroits qui sont choisis pour leur calme et leur harmonie notamment
             avec la nature. Pour plus de détails sur les lieux et les dates des
-            événements, n&apos;hésitez pas à me contacter directement.
+            événements, n&apos;hésitez pas à nous contacter directement.
           </p>
           <p className="text-sm font-semibold text-texte">
             L&apos;Espace Claie des Sens — Le Claie Des Lys
